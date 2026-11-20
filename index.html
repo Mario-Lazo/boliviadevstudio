@@ -4,109 +4,330 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Web Development Portfolio</title>
-    <meta name="description" content="Professional web development services by GMU and Bolivian University students.">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <title>Dev Studio Bolivia | Soporte técnico y soluciones digitales para tu negocio</title>
+    <meta name="description"
+        content="Soporte técnico presencial para negocios en Bolivia: computadoras, impresoras, Wi-Fi y cámaras de seguridad. También creamos sitios web y sistemas.">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/svg+xml" href="assets/logo/devstudio-logo-violet.svg">
+    <link rel="icon" type="image/svg+xml" href="assets/logo/devstudio-logo.svg">
 </head>
 
 <body>
-    <nav class="navbar glass">
-        <a href="index.html" class="logo">
-            <img src="assets/logo/devstudio-logo-name-violet.svg" alt="Dev Studio Bolivia" class="logo-img">
-        </a>
-        <div class="nav-links" id="navLinks">
-            <a href="index.html" class="active" data-lang="nav-home">Inicio</a>
-            <a href="index.html#about" data-lang="nav-about">Nosotros</a>
-            <a href="portfolio.html" data-lang="nav-products">Portafolio</a>
-            <a href="contact.html" data-lang="nav-contact">Contacto</a>
-        </div>
-        <div class="nav-actions">
-            <button id="langToggle" class="btn-toggle">EN</button>
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a href="index.html" class="logo">
+                <img src="assets/logo/devstudio-logo-name.webp" alt="Dev Studio Bolivia, inicio" class="logo-img"
+                    width="114" height="40">
+            </a>
+            <nav class="main-nav" id="navLinks" aria-label="Principal">
+                <ul>
+                    <li><a href="index.html#servicios">Servicios</a></li>
+                    <li><a href="portfolio.html">Productos</a></li>
+                    <li><a href="index.html#nosotros">Nosotros</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a class="btn btn-whatsapp btn-small header-cta"
+                    href="https://wa.me/59179870912?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20Dev%20Studio%20Bolivia."
+                    target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.489-1.761-1.663-2.06-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                    </svg>
+                    WhatsApp
+                </a>
+                <button id="menuToggle" class="menu-toggle" type="button" aria-expanded="false"
+                    aria-controls="navLinks">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" aria-hidden="true">
+                        <path d="M4 7h16M4 12h16M4 17h16" />
+                    </svg>
+                    <span>Menú</span>
+                </button>
             </div>
         </div>
-    </nav>
-    <header class="hero">
-        <div class="hero-content fade-in">
-            <div class="badge glow" data-lang="hero-badge">Servicios en Español e Inglés</div>
-            <h1 class="glow-text title-large" data-lang="hero-title">Moderniza tu Negocio.</h1>
-            <p class="subtitle" data-lang="hero-subtitle">
-                En Dev Studio Bolivia, transformamos la manera en que los negocios se conectan con sus clientes.
-                Ofrecemos desarrollo web personalizado, chatbots inteligentes y soluciones digitales diseñadas
-                especialmente para tu negocio.
-            </p>
-            <div class="cta-group">
-                <a href="portfolio.html" class="btn-primary" data-lang="hero-cta-1">Ver Nuestro Trabajo</a>
-                <a href="contact.html" class="btn-secondary" data-lang="hero-cta-2">Contáctanos</a>
-            </div>
-        </div>
-        <div class="hero-background"></div>
     </header>
 
-    <section class="page-section" id="about">
-        <div class="section-header fade-in">
-            <h1 class="glow-text" data-lang="about-title">Sobre Mí</h1>
-            <p data-lang="about-subtitle">La persona detrás de DevStudio Bolivia.</p>
-        </div>
+    <main id="contenido">
 
-        <div class="about-grid reveal">
-            <img src="assets/img/Me.jpeg" alt="Founder of Dev Studio Bolivia" class="avatar-photo">
-            <div class="about-text">
-                <p data-lang="about-p1">Soy un profesional boliviano de tecnología con formación universitaria y
-                    experiencia práctica desarrollando soluciones digitales para necesidades reales. Vivir y trabajar
-                    en Estados Unidos me ha dado el privilegio de aprender junto a profesionales experimentados y
-                    líderes empresariales exitosos. Esto ha moldeado mi forma de pensar: <strong>resolver problemas
-                        con curiosidad, trabajar con integridad, comunicarme con claridad y enfocarme siempre en crear
-                        valor genuino.</strong></p>
-                <p data-lang="about-p2">Porque soy boliviano, entiendo nuestra cultura, la forma de pensar de nuestra
-                    gente, y las oportunidades y desafíos que enfrentan los negocios locales. Mi objetivo es traer de
-                    vuelta a Bolivia el conocimiento, la experiencia y los estándares profesionales que he adquirido
-                    en Estados Unidos.</p>
-                <p data-lang="about-p3">A través de DevStudio Bolivia, quiero hacer lo que mejor sé hacer: usar la
-                    tecnología para ayudar a las personas. Ya sea que necesites fortalecer tu presencia en línea,
-                    mejorar la forma en que opera tu negocio, o transformar una idea en una solución digital, estoy
-                    aquí para escucharte, guiarte y construir algo que impulse tu crecimiento. <strong>Tu éxito no es
-                        solo otro proyecto; es la razón por la que hago este trabajo.</strong></p>
+        <!-- Portada -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="wrap">
+                <h1 id="hero-title">Soporte técnico y soluciones digitales para tu negocio</h1>
+                <p class="hero-lead">Vamos a tu negocio para instalar y arreglar computadoras, impresoras, Wi-Fi y
+                    cámaras de seguridad. También creamos sitios web y sistemas para negocios en Bolivia.</p>
+                <div class="cta-row">
+                    <a class="btn btn-whatsapp"
+                        href="https://wa.me/59179870912?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20Dev%20Studio%20Bolivia."
+                        target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.489-1.761-1.663-2.06-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                        </svg>
+                        Escríbenos por WhatsApp
+                    </a>
+                    <a class="text-link" href="#servicios">Ver servicios</a>
+                </div>
+                <p class="hero-note">Atención presencial. Consulta disponibilidad de visitas en tu ciudad.</p>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- Servicios -->
+        <section class="section section-alt" id="servicios" aria-labelledby="servicios-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2 id="servicios-title">Soporte técnico presencial</h2>
+                    <p>Vamos a tu negocio para instalar, configurar o arreglar tus equipos. Escríbenos, cuéntanos qué
+                        pasa y coordinamos una visita.</p>
+                </div>
+
+                <ul class="service-list">
+                    <li class="service">
+                        <h3>
+                            <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="3" y="4" width="18" height="12" rx="1" />
+                                <path d="M8 20h8M12 16v4" />
+                            </svg>
+                            Computadoras y programas
+                        </h3>
+                        <div class="service-body">
+                            <ul class="check-list">
+                                <li>Instalación y configuración de computadoras</li>
+                                <li>Computadoras lentas o que muestran errores</li>
+                                <li>Programas que no abren, fallan o hay que instalar</li>
+                                <li>Configuración del correo electrónico y solución de problemas</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="service">
+                        <h3>
+                            <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M6 9V3h12v6" />
+                                <rect x="3" y="9" width="18" height="8" rx="1" />
+                                <path d="M7 14h10v7H7z" />
+                            </svg>
+                            Impresoras
+                        </h3>
+                        <div class="service-body">
+                            <ul class="check-list">
+                                <li>Instalación de impresoras</li>
+                                <li>Impresoras de etiquetas, las que imprimen códigos y precios para tus productos</li>
+                                <li>Impresoras que no imprimen o que la computadora no reconoce</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="service">
+                        <h3>
+                            <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0" />
+                                <path d="M12 19h.01" />
+                            </svg>
+                            Wi-Fi y archivos
+                        </h3>
+                        <div class="service-body">
+                            <p>El Wi-Fi es la red que conecta tus equipos a internet sin cables.</p>
+                            <ul class="check-list">
+                                <li>Configuración de Wi-Fi</li>
+                                <li>Ayuda para organizar y compartir archivos entre las computadoras de tu negocio</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="service">
+                        <h3>
+                            <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="2" y="6" width="14" height="12" rx="2" />
+                                <path d="M16 10.5 22 7v10l-6-3.5" />
+                            </svg>
+                            Cámaras de seguridad
+                        </h3>
+                        <div class="service-body">
+                            <ul class="check-list">
+                                <li>Instalación y configuración de cámaras de seguridad</li>
+                                <li>Solución de problemas de imagen, conexión y grabación</li>
+                            </ul>
+                            <p>Por ejemplo: una cámara que se ve borrosa, que perdió la conexión o que dejó de
+                                grabar.</p>
+                        </div>
+                    </li>
+
+                    <li class="service">
+                        <h3>
+                            <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="3" y="4" width="18" height="16" rx="1" />
+                                <path d="M3 9h18" />
+                            </svg>
+                            Sitios web y sistemas
+                        </h3>
+                        <div class="service-body">
+                            <p>Creamos sitios web para que tus clientes te encuentren y te escriban, y sistemas como
+                                PDV para tomar pedidos y cobrar.</p>
+                            <a class="text-link" href="#productos">Ver productos y proyectos</a>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="service-cta">
+                    <a class="btn btn-whatsapp"
+                        href="https://wa.me/59179870912?text=Hola%2C%20quisiera%20coordinar%20una%20visita%20de%20soporte%20t%C3%A9cnico."
+                        target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.489-1.761-1.663-2.06-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                        </svg>
+                        Coordinar una visita
+                    </a>
+                    <p>Consulta disponibilidad de visitas en tu zona.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Productos -->
+        <section class="section" id="productos" aria-labelledby="productos-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2 id="productos-title">Productos y proyectos</h2>
+                    <p>Software y sitios web que hemos construido y que hoy están en uso.</p>
+                </div>
+
+                <article class="feature" aria-labelledby="pdv-title">
+                    <div class="shots">
+                        <figure class="shot">
+                            <img src="assets/mvp-pdv/KitchenScreen.png" alt="PDV: pantalla de cocina"
+                                loading="lazy">
+                        </figure>
+                        <figure class="shot">
+                            <img src="assets/mvp-pdv/PaymentScreen.png" alt="PDV: pantalla de pago" loading="lazy">
+                        </figure>
+                        <figure class="shot">
+                            <img src="assets/mvp-pdv/ShiftReviewScreen.png" alt="PDV: resumen de turno"
+                                loading="lazy">
+                        </figure>
+                    </div>
+                    <div>
+                        <h3 id="pdv-title">PDV, sistema de punto de venta para restaurantes</h3>
+                        <p>Un punto de venta es el programa con el que se toman pedidos y se cobra. PDV funciona en
+                            cualquier dispositivo con internet, acepta pagos en efectivo o QR sin necesidad de
+                            procesar tarjetas, y puede manejar varias sucursales desde una sola cuenta.</p>
+                        <ul class="check-list">
+                            <li>Seguimiento de pedidos en tiempo real</li>
+                            <li>Inventario y proveedores</li>
+                            <li>Reservas</li>
+                            <li>Varias sucursales en una sola cuenta</li>
+                        </ul>
+                        <a class="text-link" href="portfolio.html">Ver todas las pantallas de PDV</a>
+                    </div>
+                </article>
+
+                <h3 class="subhead">Sitios web que hicimos</h3>
+                <ul class="project-list">
+                    <li class="project">
+                        <div class="shot"><img src="assets/img/triad-energy.png" alt="Sitio web de Triad Energy"
+                                loading="lazy"></div>
+                        <div>
+                            <h3>Triad Energy</h3>
+                            <p>Una empresa de consultoría que atiende a la comunidad hispana. Recibían solicitudes por
+                                muchos canales; creamos un sitio con un solo formulario que las reúne.</p>
+                            <a class="text-link" href="https://www.triadenergy.net/" target="_blank"
+                                rel="noopener">Ver sitio&nbsp;↗</a>
+                        </div>
+                    </li>
+                    <li class="project">
+                        <div class="shot"><img src="assets/img/bolivian-salon-gallery.png"
+                                alt="Sitio web de Bolivian Salon Gallery" loading="lazy"></div>
+                        <div>
+                            <h3>Bolivian Salon Gallery</h3>
+                            <p>Un sitio web para un salón en Bolivia con un botón de WhatsApp, para que sus clientes
+                                escriban directamente.</p>
+                            <a class="text-link" href="https://dreamy-gumdrop-8ebdf6.netlify.app" target="_blank"
+                                rel="noopener">Ver sitio&nbsp;↗</a>
+                        </div>
+                    </li>
+                    <li class="project">
+                        <div class="shot"><img src="assets/img/nexo-servicios-bolivia.png"
+                                alt="Sitio web de Nexo Servicios Bolivia" loading="lazy"></div>
+                        <div>
+                            <h3>Nexo Servicios Bolivia</h3>
+                            <p>Un sitio web para una empresa en Bolivia, que se lee bien en celulares y
+                                computadoras.</p>
+                            <a class="text-link" href="https://www.nexoserviciosbolivia.com/" target="_blank"
+                                rel="noopener">Ver sitio&nbsp;↗</a>
+                        </div>
+                    </li>
+                </ul>
+                <a class="text-link" href="portfolio.html">Ver todos los proyectos</a>
+            </div>
+        </section>
+
+        <!-- Nosotros -->
+        <section class="section section-alt" id="nosotros" aria-labelledby="nosotros-title">
+            <div class="wrap about-grid">
+                <img src="assets/img/Me.jpeg" alt="Fundador de Dev Studio Bolivia" class="avatar-photo"
+                    width="640" height="640" loading="lazy">
+                <div class="about-text">
+                    <h2 id="nosotros-title">Quién está detrás de Dev Studio Bolivia</h2>
+                    <p>Soy un profesional boliviano de tecnología, con formación universitaria y experiencia práctica
+                        creando soluciones digitales. Vivo y trabajo en Estados Unidos, donde he aprendido junto a
+                        profesionales con muchos años de experiencia.</p>
+                    <p>Como boliviano, conozco cómo trabajan los negocios locales y los problemas que enfrentan día a
+                        día. Con Dev Studio Bolivia quiero usar lo que he aprendido para ayudar a esos negocios con sus
+                        equipos, su presencia en internet y la forma en que atienden y cobran a sus clientes.</p>
+                    <p>Si tienes una duda, escríbeme. Te explico las opciones con palabras claras antes de empezar
+                        cualquier trabajo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto por WhatsApp -->
+        <section class="section" id="contacto" aria-labelledby="wa-card-title">
+            <div class="wrap">
+                <div class="contact-card">
+                    <h2 id="wa-card-title">Hablemos por WhatsApp</h2>
+                    <p>Cuéntanos qué necesitas y en qué ciudad estás.</p>
+                    <a class="btn btn-whatsapp"
+                        href="https://wa.me/59179870912?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20Dev%20Studio%20Bolivia."
+                        target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.489-1.761-1.663-2.06-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                        </svg>
+                        Escríbenos por WhatsApp
+                    </a>
+                    <p class="contact-number">Número: <a href="https://wa.me/59179870912" target="_blank"
+                            rel="noopener">+591 79870912</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <footer class="site-footer">
-        <div class="footer-inner">
-            <a href="index.html" class="logo">
-                <img src="assets/logo/devstudio-logo-name-violet.svg" alt="Dev Studio Bolivia" class="logo-img">
-            </a>
-            <nav class="footer-links">
-                <a href="index.html" data-lang="nav-home">Inicio</a>
-                <a href="index.html#about" data-lang="nav-about">Nosotros</a>
-                <a href="portfolio.html" data-lang="nav-products">Portafolio</a>
-                <a href="contact.html" data-lang="nav-contact">Contacto</a>
+        <div class="wrap footer-inner">
+            <nav class="footer-links" aria-label="Pie de página">
+                <a href="index.html#servicios">Servicios</a>
+                <a href="portfolio.html">Productos</a>
+                <a href="index.html#nosotros">Nosotros</a>
+                <a href="contact.html">Contacto</a>
             </nav>
-            <div class="footer-social">
-                <a href="https://wa.me/59177968782" target="_blank" aria-label="WhatsApp">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-                        fill="currentColor">
-                        <path
-                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.489-1.761-1.663-2.06-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            <div class="footer-contact">
+                <a href="https://wa.me/59179870912" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.489-1.761-1.663-2.06-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
                     </svg>
+                    +591 79870912
                 </a>
-                <a href="https://www.facebook.com/devstudiobolivia" target="_blank" aria-label="Facebook">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-                        fill="currentColor">
-                        <path
-                            d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                <a href="https://www.facebook.com/devstudiobolivia" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
                     </svg>
+                    Facebook
                 </a>
             </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; <span class="footer-year">2026</span> Dev Studio Bolivia. <span
-                    data-lang="footer-rights">Todos los derechos reservados.</span></p>
+            <p class="footer-bottom">&copy; <span class="footer-year">2026</span> Dev Studio Bolivia. Todos los
+                derechos reservados.</p>
         </div>
     </footer>
 
